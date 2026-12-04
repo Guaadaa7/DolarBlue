@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dólar Blue Argentina</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <h1>Canela Blue </h1>
+    <p class="site-subtitle">Cotización del dólar blue hecha por Guada</p>
+  </header>
+
+  <main class="site-main">
+    <section class="quote-section" aria-labelledby="quote-title">
+      <h2 id="quote-title">Cotización Hoy</h2>
+
+      <div class="quote-cards">
+        <article class="quote-card quote-card--buy">
+          <h3>Compra</h3>
+          <p class="quote-value" id="buy-price">---</p>
+        </article>
+
+        <article class="quote-card quote-card--sell">
+          <h3>Venta</h3>
+          <p class="quote-value" id="sell-price">---</p>
+        </article>
+      </div>
+
+      <section class="last-change-section" aria-labelledby="last-change-title">
+        <h2 id="last-change-title">Último cambio del dólar</h2>
+
+        <dl class="last-change-list">
+          <div class="last-change-item">
+            <dt>Precio anterior</dt>
+            <dd id="previous-sell-price">---</dd>
+          </div>
+
+          <div class="last-change-item">
+            <dt>Precio nuevo</dt>
+            <dd id="change-current-price">---</dd>
+          </div>
+
+          <div class="last-change-item">
+            <dt>Variación en pesos</dt>
+            <dd id="last-change-amount">---</dd>
+          </div>
+
+          <div class="last-change-item">
+            <dt>Variación porcentual</dt>
+            <dd id="last-change-percent">---</dd>
+          </div>
+
+          <div class="last-change-item">
+            <dt>Fecha y hora del cambio</dt>
+            <dd id="last-change-date">---</dd>
+          </div>
+        </dl>
+      </section>
+    </section>
+
+    <section class="update-section" aria-labelledby="update-title">
+      <h2 id="update-title">Última actualización</h2>
+      <p id="last-update">---</p>
+    </section>
+
+    <section class="chart-section" aria-labelledby="chart-title">
+      <h2 id="chart-title">Evolución de la cotización</h2>
+      <div class="chart-container" id="chart-container">
+        <!-- El gráfico se agregará en una etapa futura. -->
+      </div>
+    </section>
+
+    <section class="history-section" aria-labelledby="history-title">
+      <h2 id="history-title">Historial de cambios</h2>
+
+      <table class="history-table">
+        <caption>Últimos cambios registrados de la cotización</caption>
+        <thead>
+          <tr>
+            <th scope="col">Fecha y hora</th>
+            <th scope="col">Compra</th>
+            <th scope="col">Venta</th>
+            <th scope="col">Variación</th>
+          </tr>
+        </thead>
+        <tbody id="history-body">
+          <tr>
+            <td colspan="4">Todavía no hay datos cargados.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Datos pendientes de conexión con la API.</p>
+  </footer>
+</body>
+</html>
